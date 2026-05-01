@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Gestão de Faxinas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="user-info">Módulo de Cadastro</div>
+        <a href="principal.html" class="btn-back">Voltar ao Início</a>
+    </nav>
+
+    <div class="main-content">
+        <h2 class="agendamento-titulo">Agendamentos Cadastrados</h2>
+        
+        <div class="header-actions" style="margin-top: 20px;">
+            <div class="search-box">
+                <input type="text" id="inputBusca" placeholder="Buscar por nome ou tipo...">
+                <button id="btnBuscar">Buscar</button>
+            </div>
+           
+        </div>
+
+        <table id="tabelaAgendamentos">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Cliente</th>
+                    <th>Profissional</th>
+                    <th>Tipo</th>
+                    <th>Data Início</th>
+                    <th>Status</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+    </div>
+
+    <script src="js/cadastro.js"></script>
+</body>
+</html>

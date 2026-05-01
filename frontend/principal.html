@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Principal - Gestão de Faxinas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="user-info">
+            Olá, <span id="userNameDisplay">Usuário</span> </div>
+        <button id="btnLogout" class="btn-logout">Sair (Logout)</button> </nav>
+
+    <div class="main-content">
+        <h2 style="text-align: center;" class="titulo-pagina">Bem-vindo ao Sistema de Gestão</h2>
+        <p style="text-align: center; color: #ffffff; margin-top: 10px;">Selecione o módulo que deseja acessar:</p>
+
+        <div class="menu-grid">
+            <a href="cadastro.html" class="menu-card">
+                <h3>Cadastro de Agendamento</h3>
+                <p>Marque novas faxinas e visualize os registros cadastrados.</p>
+            </a>
+
+            <a href="gestao.html" class="menu-card">
+                <h3>Gestão de Agendamentos</h3>
+                <p>Gerencie horários, edite ou exclua serviços programados.</p>
+            </a>
+        </div>
+    </div>
+
+    <script src="js/principal.js"></script>
+</body>
+</html>

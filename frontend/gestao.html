@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Horários - Gestão de Faxinas</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+    <nav class="navbar">
+        <div class="user-info">Módulo de Gestão e Horários</div>
+        <a href="principal.html" class="btn-back">Voltar ao Início</a>
+    </nav>
+
+    <div class="main-content">
+        <div class="login-container" style="max-width: 500px; margin: 0 auto;">
+            <h2>Novo Agendamento</h2>
+            <form id="formAgendamento">
+                <div class="input-group">
+                    <label for="profissional">Profissional Responsável</label>
+                    <select id="profissional" required>
+                        <option value="">Selecione um profissional...</option>
+                        <option value="1">Ana Souza</option>
+                        <option value="2">Carlos Mendes</option>
+                        <option value="3">Beatriz Costa</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="tipoServico">Tipo de Serviço</label>
+                    <select id="tipoServico" required>
+                        <option value="residencial">Faxina Residencial</option>
+                        <option value="comercial">Limpeza Comercial</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="dataInicio">Data e Hora de Início</label>
+                    <input type="datetime-local" id="dataInicio" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="dataFim">Data e Hora de Término</label>
+                    <input type="datetime-local" id="dataFim" required>
+                </div>
+
+                <button type="submit" id="btnSalvar">Confirmar Agendamento</button>
+                <div id="msgRetorno" class="error-message" style="color: #27ae60; font-weight: bold;"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/gestao.js"></script>
+</body>
+</html>
